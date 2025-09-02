@@ -1,0 +1,5 @@
+word: vikash, Reversed Word: hsakiv, Stats: {'length': 6, 'first_letter': 'v', 'last_letter': 'h', 'unique_letters': ['v', 'i', 'a', 'k', 'h', 's']}, Shout the word: <function play_game.<locals>.<lambda> at 0x100ef4360>
+word: Vikash, Reversed Word: hsakiV, Stats: {'length': 6, 'first_letter': 'V', 'last_letter': 'h', 'unique_letters': ['V', 'i', 'a', 'k', 'h', 's']}, Shout the word: <function play_game.<locals>.<lambda> at 0x100ef6660>
+word: Vikash, Reversed Word: hsakiV, Stats: {'length': 6, 'first_letter': 'V', 'last_letter': 'h', 'unique_letters': ['h', 'k', 's', 'i', 'a', 'V']}, Shout the word: VIKASH!!!
+word: INDIA, Reversed Word: AIDNI, Stats: {'length': 5, 'first_letter': 'I', 'last_letter': 'A', 'unique_letters': ['I', 'N', 'A', 'D']}, Shout the word: INDIA!!!
+word: srishti, Reversed Word: ithsirs, Stats: {'length': 7, 'first_letter': 's', 'last_letter': 'i', 'unique_letters': ['h', 't', 'r', 's', 'i']}, Shout the word: SRISHTI!!!
